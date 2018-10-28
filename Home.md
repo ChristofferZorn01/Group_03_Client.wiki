@@ -1,4 +1,4 @@
-# **Welcome to the Group_03_Server wiki!**
+# **Welcome to the Group_03_Client wiki!**
 
 NB! In order to play the dice racing game you will need another repository in conjunction: <br />
 _https://github.com/ChristofferZorn01/Group_03_Server_/_
